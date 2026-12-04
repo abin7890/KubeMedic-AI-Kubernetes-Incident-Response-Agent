@@ -470,7 +470,7 @@ A production-grade memory implementation should include data retention controls,
 
 ### Agent Diagnostic Response
 
-![KubeMedic AI Agent Response](screenshots./agent-response.png)
+![KubeMedic AI Agent Response](screenshots./agent-response.png.png)
 
 ### Kubernetes MCP Tool Execution
 
@@ -480,18 +480,18 @@ A production-grade memory implementation should include data retention controls,
 
 ![Evaluation Sets](screenshots./evaluation-cases.png).
 
-### Incident Evaluation
+### Evaluation Results
 
 ![Evaluation Results](screenshots./evaluation-results1.png.png)
-![Evaluation Results](screenshots./evaluation-results.png.png)
+![Evaluation Results](screenshots./evaluation-results2.png.png)
 
 ### Agent Observability Traces
 
-![Agent Observability](screenshots./observability-traces.png)
+![Agent Observability](screenshots./observability-traces.png.png)
 
 ### Gemini Token Usage
 
-![Gemini Token Usage](screenshots./token-usage.png)
+![Gemini Token Usage](screenshots./token-usage.png.png)
 
 ---
 
