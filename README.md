@@ -466,7 +466,6 @@ A production-grade memory implementation should include data retention controls,
 
 ## 📸 Project Screenshots
 
-> Add your actual screenshots to the `screenshots/` directory and update the filenames below.
 
 ### Agent Diagnostic Response
 
