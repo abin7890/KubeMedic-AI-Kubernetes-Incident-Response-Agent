@@ -477,7 +477,7 @@ A production-grade memory implementation should include data retention controls,
 
 ### evaluation sets
 
-![Evaluation Sets](screenshots./evaluation-cases).
+![Evaluation Sets](screenshots./evaluation-cases.png).
 
 ### Evaluation Results
 
